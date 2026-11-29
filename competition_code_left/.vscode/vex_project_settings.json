@@ -1,0 +1,18 @@
+{
+	"extension": {
+		"version": "0.8.2026020401",
+		"json": 2
+	},
+	"project": {
+		"name": "competition_code_right",
+		"description": "First time writing autonomous code kinda nervy...but here is the competition templete that has the pre-autonomous, autonomous, and driver control functions. This code is for when the robot starts on the right side of the alliance side.",
+		"creationDate": "Sun, 29 Nov 2026 00:25:25 GMT",
+		"platform": "V5",
+		"language": "python",
+		"slot": 1,
+		"sdkVersion": "V5_1_0_1_25",
+		"python": {
+			"main": "src/main.py"
+		}
+	}
+}
